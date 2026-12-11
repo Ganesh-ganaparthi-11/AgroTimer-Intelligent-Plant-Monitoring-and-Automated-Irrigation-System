@@ -40,7 +40,7 @@ External membrane **4×4 keypad** used for entering menu selections, time/date v
 
 **LM35** analog temperature sensor connected to the LPC2148 ADC channel.
 
-![FC-28 soil moisture module, powered](Demo/08_Soil_sensor_module.jpg)
+![FC-28 soil moisture module, powered](Demo/08-Soil_sensor_module.jpg)
 
 **FC-28** soil moisture comparator/amplifier module powered on with green power LED lit, feeding analog output (`AO`) to the ADC.
 
