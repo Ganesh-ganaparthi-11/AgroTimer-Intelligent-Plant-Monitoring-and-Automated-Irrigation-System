@@ -1,6 +1,6 @@
 # AgroTimer — Circuit and connections
 
-![Circuit diagram — Proteus simulation schematic](docs/circuit-diagram.jpg)
+![Circuit diagram — Proteus simulation schematic](Documents/Circuit_Diagram.jpeg)
 
 Note: in this drawing the four switches are wired active-low
 (10K pull-ups to power rail, common to ground).
