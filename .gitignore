@@ -1,0 +1,21 @@
+# Keil build outputs — rebuildable, do not commit
+Objects/
+Listings/
+*.o
+*.axf
+*.hex
+*.bin
+*.crf
+*.d
+*.dep
+*.lnp
+*.map
+*.lst
+*.htm
+*.bak
+*.uvgui.*
+*.uvopt.bak
+# Local backups and test mains — not part of the submitted project
+*_bkp
+main_delay_test.c
+main_stopwatch_test.c
