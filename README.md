@@ -114,55 +114,45 @@ The project is organized into separate driver files and application modules for 
 text
 AgroTimer/
 │
-├── main_agro.c
+├── mainpro.c
 │
 ├── Application/
-│   ├── agro.c
-│   ├── agro.h
+│   ├── irregation.c
+│   ├── irregation.h
 │   ├── menu.c
 │   └── menu.h
 │
 ├── GPIO/
-│   ├── agro_gpio.c
-│   └── agro_gpio.h
+│   ├── gpiopro.c
+│   └── gpiopro.h
 │
 ├── ADC/
-│   ├── adc.c
-│   ├── adc.h
-│   └── adc_defines.h
+│   ├── adcpro.c
+│   ├── adcpro.h
 │
 ├── LCD/
-│   ├── lcd.c
-│   ├── lcd.h
-│   └── lcd_defines.h
+│   ├── lcdpro.c
+│   ├── lcdpro.h
 │
 ├── Keypad/
-│   ├── keypad.c
-│   ├── keypad.h
-│   └── keypad_defines.h
+│   ├── keypadpro.c
+│   ├── keypadpro.h
 │
 ├── RTC/
-│   ├── rtc.c
-│   ├── rtc.h
-│   └── rtc_defines.h
+│   ├── rtcpro.c
+│   ├── rtcpro.h
 │
 ├── Timer/
-│   ├── timer.c
-│   ├── timer.h
-│   └── timer_defines.h
+│   ├── timerpro.c
+│   ├── timerpro.h
 │
 ├── Interrupt/
-│   ├── eint1.c
-│   └── eint1.h
+│   ├── interruptpro.c
+│   └── interruptpro.h
 │
 ├── UART/
-│   ├── uart_agro.c
-│   └── uart_agro.h
-│
-└── Documentation/
-    ├── Proteus_Circuit.png
-    └── Block_Diagram.png
-
+│   ├── uartpro.c
+│   └── uartpro.h
 
 Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.
 
