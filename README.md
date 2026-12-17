@@ -153,7 +153,7 @@ AgroTimer/
 ├── UART/
 │   ├── uartpro.c
 │   └── uartpro.h
-(Documents/Demo/blockdiagram.jpeg)
+
 Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.
 
 ## 7. Systematic Block Diagram
