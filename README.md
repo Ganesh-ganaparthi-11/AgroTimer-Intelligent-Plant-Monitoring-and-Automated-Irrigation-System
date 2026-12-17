@@ -109,50 +109,9 @@ The AgroTimer system operates according to the following sequence:
 
 ## 6. Project Folder Structure
 
-The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
+![Project Folder Structure](project_folder_structure.jpeg)
 
-text
-AgroTimer/
-│
-├── mainpro.c
-│
-├── Application/
-│   ├── irregation.c
-│   ├── irregation.h
-│   ├── menu.c
-│   └── menu.h
-│
-├── GPIO/
-│   ├── gpiopro.c
-│   └── gpiopro.h
-│
-├── ADC/
-│   ├── adcpro.c
-│   ├── adcpro.h
-│
-├── LCD/
-│   ├── lcdpro.c
-│   ├── lcdpro.h
-│
-├── Keypad/
-│   ├── keypadpro.c
-│   ├── keypadpro.h
-│
-├── RTC/
-│   ├── rtcpro.c
-│   ├── rtcpro.h
-│
-├── Timer/
-│   ├── timerpro.c
-│   ├── timerpro.h
-│
-├── Interrupt/
-│   ├── interruptpro.c
-│   └── interruptpro.h
-│
-├── UART/
-│   ├── uartpro.c
-│   └── uartpro.h
+The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
 
 Note: This is a suggested logical folder structure. The actual files and filenames should match your Keil project.
 
@@ -160,55 +119,8 @@ Note: This is a suggested logical folder structure. The actual files and filenam
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-text
-              +-----------------------+
-              |     INPUT SECTION     |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-    +-----------+  +-----------+  +-----------+
-    |   Soil    |  |   LM35    |  |   RTC     |
-    | Moisture  |  |  Sensor   |  |  Module   |
-    |  Sensor   |  |           |  |           |
-    +-----------+  +-----------+  +-----------+
-          |              |              |
-          +--------------+--------------+
-                         |
-                         v
-              +-----------------------+
-              |      LPC21xx          |
-              |   MICROCONTROLLER     |
-              |                       |
-              |  +-----------------+  |
-              |  | ADC             |  |
-              |  | GPIO            |  |
-              |  | RTC             |  |
-              |  | TIMER           |  |
-              |  | EINT1 / EINT2   |  |
-              |  | UART            |  |
-              |  +-----------------+  |
-              +-----------------------+
-                         |
-          +--------------+--------------+
-          |              |              |
-          v              v              v
-    +-----------+  +-----------+  +-----------+
-    |   LCD     |  |  Keypad   |  | UART      |
-    | 16 x 2    |  |  4 x 4    |  | Serial    |
-    | Display   |  |           |  | Monitor   |
-    +-----------+  +-----------+  +-----------+
-                         |
-                         v
-              +-----------------------+
-              |    PUMP CONTROL       |
-              |   Relay / Driver      |
-              +-----------------------+
-                         |
-                         v
-              +-----------------------+
-              |      DC WATER PUMP    |
-              +-----------------------+
+![Systematic Block Diagram](blockdiagram.jpeg)
+
 
     Configuration Switch: SW3 / EINT1
     Emergency Switch: SW4 / EINT2
@@ -225,11 +137,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-*Insert your complete Proteus circuit screenshot below.*
-
-text
-[Insert Proteus Circuit Diagram Image Here]
-
+![Proteus Circuit Diagram](Circuit_diagram.jpeg)
 
 ### 8.2 Circuit Description
 
