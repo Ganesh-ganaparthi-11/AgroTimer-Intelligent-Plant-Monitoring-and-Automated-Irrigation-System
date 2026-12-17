@@ -109,7 +109,7 @@ The AgroTimer system operates according to the following sequence:
 
 ## 6. Project Folder Structure
 
-![Project Folder Structure](project_folder_structure.jpeg)
+![Project Folder Structure](Documents/Demo/project_folder_structure.jpeg)
 
 The project is organized into separate driver files and application modules for easy development, debugging, and maintenance.
 
@@ -119,7 +119,7 @@ Note: This is a suggested logical folder structure. The actual files and filenam
 
 The following block diagram illustrates the overall architecture and communication between the input devices, LPC21xx microcontroller, and output devices.
 
-![Systematic Block Diagram](blockdiagram.jpeg)
+![Systematic Block Diagram](Documents/Demo/blockdiagram.jpeg)
 
 
     Configuration Switch: SW3 / EINT1
@@ -137,7 +137,7 @@ The Proteus simulation is used to verify the peripheral connections, sensor inpu
 
 ### 8.1 Proteus Circuit Diagram
 
-![Proteus Circuit Diagram](Circuit_diagram.jpeg)
+![Proteus Circuit Diagram](Documents/Demo/ProteusCircuitDiagram.jpeg)
 
 ### 8.2 Circuit Description
 
